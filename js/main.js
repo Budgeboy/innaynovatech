@@ -1,8 +1,3 @@
-/* ==========================================
-   INNAYNOVA TECH LIMITED - MAIN.JS
-   Multi-Page, Animated, Responsive Website
-   ========================================== */
-
 document.addEventListener('DOMContentLoaded', function() {
 
     // =====================
